@@ -11,8 +11,11 @@ Start with **Git** and **Chezmoi**. Then install the tools you want to use:
 | Shell & prompt | Zsh, Starship |
 | Terminal & system info | Ghostty, Fastfetch |
 | Git & editing | LazyGit, Neovim |
+| Coding assistant | OpenCode |
 
 **Optional extras:** JetBrainsMono Nerd Font for icons and glyphs, Oh My Zsh with `zsh-autosuggestions` and `zsh-syntax-highlighting`, and `make` if you use Neovim's Telescope native extension.
+
+**OpenCode extras:** Codex CLI for the quota indicator, and Codebase Memory MCP for code navigation. If you use Codebase Memory, put `codebase-memory-mcp` on your `PATH` before applying the dotfiles.
 
 Chezmoi manages the configuration files. Use each tool's official instructions to install the applications.
 

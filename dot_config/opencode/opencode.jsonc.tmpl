@@ -1,0 +1,56 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai/gpt-6.2-sol",
+  "small_model": "openai/gpt-6-luna",
+  "default_agent": "build",
+  "providers": {
+    "openai": {
+      "models": {
+        "gpt-6.2-sol": {
+          "settings": {
+            "reasoningEffort": "medium"
+          }
+        }
+      }
+    }
+  },
+  "agents": {
+    "build": {
+      "model": "openai/gpt-6.2-sol#medium"
+    },
+    "plan": {
+      "model": "openai/gpt-6.2-sol#high"
+    },
+    "general": {
+      "model": "openai/gpt-6.2-sol#high"
+    },
+    "explore": {
+      "model": "openai/gpt-6-luna#medium"
+    },
+    "compaction": {
+      "model": "openai/gpt-6.2-sol#low"
+    },
+    "summary": {
+      "model": "openai/gpt-6.2-sol#low"
+    },
+    "title": {
+      "model": "openai/gpt-6.2-sol#low"
+    }
+  },
+  "mcp": {
+    "chrome-devtools": {
+      "type": "local",
+      "command": ["npx", "-y", "chrome-devtools-mcp@latest"],
+      "enabled": false
+    },
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp@latest", "--caps=core"],
+      "enabled": false
+    }{{ with lookPath "codebase-memory-mcp" }},
+    "codebase-memory-mcp": {
+      "command": [{{ . | toJson }}],
+      "type": "local"
+    }{{ end }}
+  }
+}

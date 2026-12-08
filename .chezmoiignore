@@ -12,4 +12,6 @@ README.md
 .zshrc
 .config/nvim
 .config/nvim/**
+.config/opencode
+.config/opencode/**
 {{ end }}
