@@ -6,4 +6,6 @@
 .config/fastfetch/**
 .config/lazygit
 .config/lazygit/**
+.zshenv
+.zshrc
 {{ end }}
