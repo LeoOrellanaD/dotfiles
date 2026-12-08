@@ -1,0 +1,5 @@
+{{ if ne (index . "profile" | default "dev") "dev" }}
+.config/starship.toml
+.config/ghostty
+.config/ghostty/**
+{{ end }}
