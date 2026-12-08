@@ -1,0 +1,139 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "display": {
+        "key": {
+            "width": 20
+        }
+    },
+    "logo": {
+        "type": "file",
+        "source": "~/.config/fastfetch/ascii/zelda-color.txt",
+        "color": {
+            "1": "#eed49f"
+        },
+        "padding": {
+            "top": 1,
+            "left": 2
+        }
+    },
+    "modules": [
+        "break",
+        {
+            "type": "custom",
+            "format": "┌─ Hardware ───────────────────────────────────────────────────────────────────────┐",
+            "outputColor": "#ed8796"
+        },
+        {
+            "type": "title",
+            "key": "│ PC",
+            "keyColor": "#a6da95"
+        },
+        {
+            "type": "cpu",
+            "key": "│ ├ 󰍛 CPU",
+            "keyColor": "#a6da95",
+            "showPeCoreCount": true,
+            "format": "{1}"
+        },
+        {
+            "type": "gpu",
+            "key": "│ ├ 󰍛 GPU",
+            "keyColor": "#a6da95"
+        },
+        {
+            "type": "memory",
+            "key": "│ └ 󰍛 Memory",
+            "keyColor": "#a6da95"
+        },
+        {
+            "type": "custom",
+            "format": "└──────────────────────────────────────────────────────────────────────────────────┘",
+            "outputColor": "#ed8796"
+        },
+        "break",
+        {
+            "type": "custom",
+            "format": "┌─ Software ───────────────────────────────────────────────────────────────────────┐",
+            "outputColor": "#ed8796"
+        },
+        {
+            "type": "os",
+            "key": "│ OS",
+            "keyColor": "#eed49f"
+        },
+        {
+            "type": "kernel",
+            "key": "│ ├ Kernel",
+            "keyColor": "#eed49f"
+        },
+        {
+            "type": "command",
+            "key": "│ ├ 󰏖 Packages",
+            "keyColor": "#eed49f",
+            "text": "$HOME/.config/fastfetch/scripts/packages.sh"
+        },
+        {
+            "type": "shell",
+            "key": "│ ├ Shell",
+            "keyColor": "#eed49f"
+        },
+        {
+            "type": "command",
+            "key": "│ ├ OS Age",
+            "keyColor": "#eed49f",
+            "text": "$HOME/.config/fastfetch/scripts/os-age.sh"
+        },
+        {
+            "type": "uptime",
+            "key": "│ └ Uptime",
+            "keyColor": "#eed49f"
+        },
+        {
+            "type": "custom",
+            "format": "└──────────────────────────────────────────────────────────────────────────────────┘",
+            "outputColor": "#ed8796"
+        },
+        "break",
+        {
+            "type": "custom",
+            "format": "┌─ Desktop ────────────────────────────────────────────────────────────────────────┐",
+            "outputColor": "#ed8796"
+        },
+        {
+            "type": "de",
+            "key": "│ DE",
+            "keyColor": "#8aadf4"
+        },
+        {
+            "type": "lm",
+            "key": "│ ├ LM",
+            "keyColor": "#8aadf4"
+        },
+        {
+            "type": "wm",
+            "key": "│ ├ WM",
+            "keyColor": "#8aadf4"
+        },
+        {
+            "type": "gpu",
+            "key": "│ ├ 󰍛 GPU Driver",
+            "keyColor": "#8aadf4",
+            "format": "{3}"
+        },
+        {
+            "type": "wmtheme",
+            "key": "│ └ 󰉼 Theme",
+            "keyColor": "#8aadf4"
+        },
+        {
+            "type": "custom",
+            "format": "└──────────────────────────────────────────────────────────────────────────────────┘",
+            "outputColor": "#ed8796"
+        },
+        {
+            "type": "custom",
+            "format": "                                  \u001b[38;2;54;58;79m●  \u001b[38;2;237;135;150m●  \u001b[38;2;166;218;149m●  \u001b[38;2;238;212;159m●  \u001b[38;2;138;173;244m●  \u001b[38;2;245;189;230m●  \u001b[38;2;139;213;202m●  \u001b[38;2;202;211;245m●"
+        },
+        "break"
+    ]
+}

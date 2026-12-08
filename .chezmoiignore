@@ -2,4 +2,6 @@
 .config/starship.toml
 .config/ghostty
 .config/ghostty/**
+.config/fastfetch
+.config/fastfetch/**
 {{ end }}
