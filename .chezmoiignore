@@ -4,4 +4,6 @@
 .config/ghostty/**
 .config/fastfetch
 .config/fastfetch/**
+.config/lazygit
+.config/lazygit/**
 {{ end }}
