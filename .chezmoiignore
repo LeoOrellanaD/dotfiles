@@ -8,4 +8,6 @@
 .config/lazygit/**
 .zshenv
 .zshrc
+.config/nvim
+.config/nvim/**
 {{ end }}
